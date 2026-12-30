@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "repository": {
+    "remote": "origin",
+    "branch": "version_controller"
+  },
+  "apps": [
+    {
+      "id": "figma-restore",
+      "name": "FigmaRestore",
+      "bundleIdentifier": "com.figmarestore.app",
+      "archivePrefix": "FigmaRestore",
+      "feedPath": "appcast.xml",
+      "downloadsPath": "downloads",
+      "rawDownloadPrefix": "https://raw.githubusercontent.com/evanbiz08/AppUpdateHub/version_controller/downloads/",
+      "sparkleToolsPath": "../FigmaRestore/.build/artifacts/sparkle/Sparkle/bin",
+      "keyAccount": "ed25519",
+      "maximumVersions": 3,
+      "latestVersion": "1.0.23",
+      "appConfig": {
+        "xlogEndpoint": "http://10.86.11.252:17890/mcp",
+        "xlogToken": "c7438e8549925e0c50d75a61141df904321287cba14d3ec159b34bf491dc5f96"
+      }
+    }
+  ]
+}
